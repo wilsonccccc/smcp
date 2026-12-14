@@ -1,5 +1,7 @@
 # SMCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-santiagomlr-smcp-15918327/badge.svg)](https://www.tensorblock.co/mcp/servers/github-santiagomlr-smcp-15918327)
+
 SMCP connects your AI to your computer: WhatsApp, Gmail, Obsidian notes, tasks, calendar, reminders, Apple Notes, files, the clipboard, the terminal and app control. It needs no SMCP account, runs no servers of its own and collects no telemetry.
 
 It lives in the menu bar and connects to Claude Code, Claude Desktop, Cursor, VS Code and Antigravity. Claude mobile, Claude web and ChatGPT connect through a private URL.
